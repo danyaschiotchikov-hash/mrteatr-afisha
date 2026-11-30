@@ -9,3 +9,17 @@ android-package*.zip
 
 scripts/upload-server.mjs
 android-src/
+
+# Credentials must stay outside version control
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.key
+local-data/
+server-data/
