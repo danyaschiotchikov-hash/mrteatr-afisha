@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T07:16:07.741Z",
+  "updatedAt": "2026-11-30T16:27:00.137Z",
   "source": "https://disk.yandex.ru/d/VdZkIGtNvMAOuw",
   "recordings": [
     {
@@ -2052,6 +2052,13 @@
       "key": "щелкунчик",
       "category": "Балет",
       "url": "https://disk.yandex.ru/d/VdZkIGtNvMAOuw/%D0%91%D0%B0%D0%BB%D0%B5%D1%82/2026%2011%2020%20%D0%A9%D0%B5%D0%BB%D0%BA%D1%83%D0%BD%D1%87%D0%B8%D0%BA"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Алиса",
+      "key": "алиса",
+      "category": "Балет",
+      "url": "https://disk.yandex.ru/d/VdZkIGtNvMAOuw/%D0%91%D0%B0%D0%BB%D0%B5%D1%82/2026%2011%2028%20%D0%90%D0%BB%D0%B8%D1%81%D0%B0"
     }
   ]
 }
