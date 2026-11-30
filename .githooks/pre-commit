@@ -1,6 +1,11 @@
 #!/bin/sh
 set -eu
-python3 scripts/check-private-files.py
+cd "$(git rev-parse --show-toplevel)"
+if command -v python3 >/dev/null 2>&1; then
+  python3 scripts/check-private-files.py
+else
+  python scripts/check-private-files.py
+fi
 if ! command -v gitleaks >/dev/null 2>&1; then
   echo 'Commit blocked: install Gitleaks first.' >&2
   exit 1
