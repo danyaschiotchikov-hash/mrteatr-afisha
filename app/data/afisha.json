@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:57:14.586Z",
+  "updatedAt": "2026-12-06T14:06:55.076Z",
   "source": "https://mrteatr.ru/afisha/",
   "performances": [
     {
@@ -3282,7 +3282,7 @@
     {
       "id": 974,
       "date": "2026-12-31 12:00:00",
-      "hasTickets": false,
+      "hasTickets": true,
       "stage": null,
       "spectacle": {
         "slug": "shchelkunchik",
