@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:37:50.697Z",
+  "updatedAt": "2026-12-12T20:19:21.927Z",
   "source": "https://disk.yandex.ru/d/VdZkIGtNvMAOuw",
   "recordings": [
     {
@@ -2073,6 +2073,13 @@
       "key": "гала-концерт",
       "category": "Опера",
       "url": "https://disk.yandex.ru/d/VdZkIGtNvMAOuw/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0/2026%2012%2008%20%D0%93%D0%B0%D0%BB%D0%B0-%D0%BA%D0%BE%D0%BD%D1%86%D0%B5%D1%80%D1%82"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Сампо",
+      "key": "сампо",
+      "category": "Балет",
+      "url": "https://disk.yandex.ru/d/VdZkIGtNvMAOuw/%D0%91%D0%B0%D0%BB%D0%B5%D1%82/2026%2012%2012%20%D0%A1%D0%B0%D0%BC%D0%BF%D0%BE"
     }
   ]
 }
