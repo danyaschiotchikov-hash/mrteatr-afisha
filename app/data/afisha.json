@@ -1,207 +1,7 @@
 {
-  "updatedAt": "2026-12-29T13:14:37.625Z",
+  "updatedAt": "2026-12-30T12:28:37.695Z",
   "source": "https://mrteatr.ru/afisha/",
   "performances": [
-    {
-      "id": 993,
-      "date": "2026-12-29 19:00:00",
-      "hasTickets": true,
-      "stage": null,
-      "spectacle": {
-        "slug": "letuchaya-mysh",
-        "title": "Летучая мышь",
-        "author": "И. Штраус",
-        "genre": "Оперетта в трех действиях",
-        "type": "Оперетта",
-        "age": "12+",
-        "duration": "3 часа",
-        "intermission": "2 антракта",
-        "description": "«Летучая мышь» — самая праздничная и фееричная оперетта. Здесь интрига закручена вокруг маскарада, герои флиртуют направо и налево, а музыка искрится и сверкает, щедро даря всем настроение легкости и веселья! Здесь, как верно заметил критик, «непрерывно поют, танцуют, болтают всякую смешную чушь, создавая зрелищную гармонию, которая навсегда оставляет в душе зрителя брызги шампанского». Гениальная музыка Иоганна Штрауса и блестящая, полная изящества и остроумия пьеса Николая Эрдмана — это три действия слегка абсурдной путаницы, шуток и «коварных» интриг под искрометную музыку короля вальсов.",
-        "image": "https://mrteatr.ru/content/spectacles/30/30e9b836d893718631d9cd02c79c8402-img-7717.jpg",
-        "premiereDate": "2011-08-07",
-        "authors": [
-          {
-            "position": "Либретто",
-            "persons": [
-              {
-                "slug": "",
-                "name": "Н. Эрдман, М. Вольпин",
-                "hasPage": false
-              }
-            ]
-          },
-          {
-            "position": "Музыкальный руководитель и дирижер",
-            "persons": [
-              {
-                "slug": "sinkevich",
-                "name": "Михаил Синькевич",
-                "hasPage": true
-              }
-            ]
-          },
-          {
-            "position": "Режиссер-постановщик",
-            "persons": [
-              {
-                "slug": "",
-                "name": "Ольга Мухортова",
-                "hasPage": false
-              }
-            ]
-          },
-          {
-            "position": "Художник-постановщик",
-            "persons": [
-              {
-                "slug": "",
-                "name": "Вячеслав Окунев",
-                "hasPage": false
-              }
-            ]
-          },
-          {
-            "position": "Балетмейстер",
-            "persons": [
-              {
-                "slug": "",
-                "name": "Ирина Новик",
-                "hasPage": false
-              }
-            ]
-          },
-          {
-            "position": "Хормейстер",
-            "persons": [
-              {
-                "slug": "aleksandr-zorin",
-                "name": "Александр Зорин",
-                "hasPage": true
-              }
-            ]
-          }
-        ],
-        "recordings": [
-          {
-            "date": "2026-11-06",
-            "url": "https://disk.yandex.ru/d/VdZkIGtNvMAOuw/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0/2026%2011%2006%20%D0%9B%D0%B5%D1%82%D1%83%D1%87%D0%B0%D1%8F%20%D0%BC%D1%8B%D1%88%D1%8C"
-          },
-          {
-            "date": "2025-11-23",
-            "url": "https://disk.yandex.ru/d/VdZkIGtNvMAOuw/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0/2025%2011%2023%20%D0%9B%D0%B5%D1%82%D1%83%D1%87%D0%B0%D1%8F%20%D0%BC%D1%8B%D1%88%D1%8C"
-          },
-          {
-            "date": "2025-04-13",
-            "url": "https://disk.yandex.ru/d/VdZkIGtNvMAOuw/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0/2025%2004%2013%20%D0%9B%D0%B5%D1%82%D1%83%D1%87%D0%B0%D1%8F%20%D0%BC%D1%8B%D1%88%D1%8C"
-          },
-          {
-            "date": "2024-09-20",
-            "url": "https://disk.yandex.ru/d/VdZkIGtNvMAOuw/%D0%91%D0%B0%D0%BB%D0%B5%D1%82%20%D0%B2%20%D0%BE%D0%BF%D0%B5%D1%80%D0%B5/2024%2009%2020%20%D0%9B%D0%B5%D1%82%D1%83%D1%87%D0%B0%D1%8F%20%D0%BC%D1%8B%D1%88%D1%8C"
-          },
-          {
-            "date": "2024-05-08",
-            "url": "https://disk.yandex.ru/d/VdZkIGtNvMAOuw/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0/2024%2005%2008%20%D0%9B%D0%B5%D1%82%D1%83%D1%87%D0%B0%D1%8F%20%D0%BC%D1%8B%D1%88%D1%8C"
-          },
-          {
-            "date": "2024-03-31",
-            "url": "https://disk.yandex.ru/d/VdZkIGtNvMAOuw/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0/2024%2003%2031%20%D0%9B%D0%B5%D1%82%D1%83%D1%87%D0%B0%D1%8F%20%D0%BC%D1%8B%D1%88%D1%8C"
-          },
-          {
-            "date": "2023-12-29",
-            "url": "https://disk.yandex.ru/d/VdZkIGtNvMAOuw/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0/2023%2012%2029%20%D0%9B%D0%B5%D1%82%D1%83%D1%87%D0%B0%D1%8F%20%D0%BC%D1%8B%D1%88%D1%8C"
-          },
-          {
-            "date": "2023-10-08",
-            "url": "https://disk.yandex.ru/d/VdZkIGtNvMAOuw/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0/2023%2010%2008%20%D0%9B%D0%B5%D1%82%D1%83%D1%87%D0%B0%D1%8F%20%D0%BC%D1%8B%D1%88%D1%8C"
-          },
-          {
-            "date": "2023-01-05",
-            "url": "https://disk.yandex.ru/d/VdZkIGtNvMAOuw/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0/2023%2001%2005%20%D0%9B%D0%B5%D1%82%D1%83%D1%87%D0%B0%D1%8F%20%D0%BC%D1%8B%D1%88%D1%8C"
-          },
-          {
-            "date": "2022-11-16",
-            "url": "https://disk.yandex.ru/d/VdZkIGtNvMAOuw/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0/2022%2011%2016%20%D0%9B%D0%B5%D1%82%D1%83%D1%87%D0%B0%D1%8F%20%D0%BC%D1%8B%D1%88%D1%8C"
-          }
-        ]
-      },
-      "conductors": [
-        "Владимир Кулагин"
-      ],
-      "cast": [
-        {
-          "role": "Генрих Айзенштайн",
-          "names": [
-            "Максим Аксёнов"
-          ]
-        },
-        {
-          "role": "Розалинда",
-          "names": [
-            "Наталья Ландовская"
-          ]
-        },
-        {
-          "role": "Адель",
-          "names": [
-            "Эльвина Муллина"
-          ]
-        },
-        {
-          "role": "Фальк",
-          "names": [
-            "Павел Алдаков"
-          ]
-        },
-        {
-          "role": "Альфред",
-          "names": [
-            "Константин Безродный"
-          ]
-        },
-        {
-          "role": "Князь Орловский",
-          "names": [
-            "Вячеслав Хавренок"
-          ]
-        },
-        {
-          "role": "Адвокат Блинд",
-          "names": [
-            "Петр Хухрин"
-          ]
-        },
-        {
-          "role": "Франк",
-          "names": [
-            "Александр Ватолкин"
-          ]
-        },
-        {
-          "role": "Дежурный по тюрьме",
-          "names": [
-            "Александр Стрелков"
-          ]
-        },
-        {
-          "role": "Помощник дежурного по тюрьме",
-          "names": [
-            "Кирилл Иващенко"
-          ]
-        },
-        {
-          "role": "Лесничий",
-          "names": [
-            "Михаил Семёнов"
-          ]
-        },
-        {
-          "role": "Дама в белом",
-          "names": [
-            "Валерия Соколова"
-          ]
-        }
-      ]
-    },
     {
       "id": 973,
       "date": "2026-12-30 18:00:00",
@@ -490,7 +290,7 @@
     {
       "id": 974,
       "date": "2026-12-31 12:00:00",
-      "hasTickets": false,
+      "hasTickets": true,
       "stage": null,
       "spectacle": {
         "slug": "shchelkunchik",
@@ -1472,7 +1272,7 @@
     {
       "id": 975,
       "date": "2027-01-04 18:00:00",
-      "hasTickets": false,
+      "hasTickets": true,
       "stage": null,
       "spectacle": {
         "slug": "shchelkunchik",
@@ -2237,7 +2037,7 @@
     {
       "id": 982,
       "date": "2027-01-07 18:00:00",
-      "hasTickets": false,
+      "hasTickets": true,
       "stage": null,
       "spectacle": {
         "slug": "rozhdestvenskiy-gala-koncert",
@@ -2979,7 +2779,7 @@
     {
       "id": 1016,
       "date": "2027-01-10 16:00:00",
-      "hasTickets": true,
+      "hasTickets": false,
       "stage": null,
       "spectacle": {
         "slug": "taynaya-komnata-ili-v-pogone-za-belym-krolikom-dlya-teh-kto-starshe-12-let",
