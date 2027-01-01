@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T12:50:12.604Z",
+  "updatedAt": "2027-01-01T13:20:40.541Z",
   "source": "https://mrteatr.ru/afisha/",
   "performances": [
     {
       "id": 977,
       "date": "2027-01-02 12:00:00",
-      "hasTickets": true,
+      "hasTickets": false,
       "stage": null,
       "spectacle": {
         "slug": "morozko",
@@ -116,7 +116,7 @@
     {
       "id": 978,
       "date": "2027-01-02 15:00:00",
-      "hasTickets": true,
+      "hasTickets": false,
       "stage": null,
       "spectacle": {
         "slug": "morozko",
@@ -1467,7 +1467,7 @@
     {
       "id": 982,
       "date": "2027-01-07 18:00:00",
-      "hasTickets": true,
+      "hasTickets": false,
       "stage": null,
       "spectacle": {
         "slug": "rozhdestvenskiy-gala-koncert",
