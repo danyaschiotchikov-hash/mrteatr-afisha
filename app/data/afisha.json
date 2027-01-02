@@ -1,118 +1,7 @@
 {
-  "updatedAt": "2027-01-01T13:20:40.541Z",
+  "updatedAt": "2027-01-02T11:52:50.972Z",
   "source": "https://mrteatr.ru/afisha/",
   "performances": [
-    {
-      "id": 977,
-      "date": "2027-01-02 12:00:00",
-      "hasTickets": false,
-      "stage": null,
-      "spectacle": {
-        "slug": "morozko",
-        "title": "Морозко",
-        "author": "В. Максимов",
-        "genre": "Музыкальная сказка в одном действии для детей и взрослых",
-        "type": "Для детей",
-        "age": "0+",
-        "duration": "50 минут",
-        "intermission": null,
-        "description": "В спектакле о хозяине зимнего леса Морозко и двух сестрах – трудолюбивой Маше и ленивой Лушке – все герои поют и танцуют. Театральные эффекты не заслонят основную идею сказки: что посеешь – то и пожнёшь. Фантазийные декорации и костюмы, музыка, под которую трудно усидеть на месте, и обязательный хэппи-энд – это и есть  «Морозко».",
-        "image": "https://mrteatr.ru/content/spectacles/68/68d05f27746ca8cdcdbf28dd4db0a3aa-20-min.jpg",
-        "premiereDate": "2011-12-24",
-        "authors": [
-          {
-            "position": "Режиссер-постановщик",
-            "persons": [
-              {
-                "slug": "",
-                "name": "Владислав Капп",
-                "hasPage": false
-              }
-            ]
-          },
-          {
-            "position": "Музыкальный руководитель",
-            "persons": [
-              {
-                "slug": "vladimir-kulagin",
-                "name": "Владимир Кулагин",
-                "hasPage": true
-              }
-            ]
-          },
-          {
-            "position": "Художник-постановщик",
-            "persons": [
-              {
-                "slug": "",
-                "name": "Елисей Шепелев",
-                "hasPage": false
-              }
-            ]
-          },
-          {
-            "position": "Балетмейстеры",
-            "persons": [
-              {
-                "slug": "natalya-galcina",
-                "name": "Наталья Гальцина",
-                "hasPage": true
-              },
-              {
-                "slug": "vadim-haritonov",
-                "name": "Вадим Харитонов",
-                "hasPage": true
-              }
-            ]
-          }
-        ],
-        "recordings": [
-          {
-            "date": "2022-12-21",
-            "url": "https://disk.yandex.ru/d/VdZkIGtNvMAOuw/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0/2022%2012%2021%20%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%D0%BA%D0%BE"
-          }
-        ]
-      },
-      "conductors": [],
-      "cast": [
-        {
-          "role": "Маша",
-          "names": [
-            "Наталья Ландовская"
-          ]
-        },
-        {
-          "role": "Ваня",
-          "names": [
-            "Константин Безродный"
-          ]
-        },
-        {
-          "role": "Лушка",
-          "names": [
-            "Юлия Смолина"
-          ]
-        },
-        {
-          "role": "Мачеха",
-          "names": [
-            "Нина Болдырева"
-          ]
-        },
-        {
-          "role": "Сват",
-          "names": [
-            "Иван Подойников"
-          ]
-        },
-        {
-          "role": "Мороз",
-          "names": [
-            "Юрий Заряднов"
-          ]
-        }
-      ]
-    },
     {
       "id": 978,
       "date": "2027-01-02 15:00:00",
@@ -227,7 +116,7 @@
     {
       "id": 979,
       "date": "2027-01-02 18:00:00",
-      "hasTickets": true,
+      "hasTickets": false,
       "stage": null,
       "spectacle": {
         "slug": "morozko",
@@ -338,7 +227,7 @@
     {
       "id": 987,
       "date": "2027-01-03 14:00:00",
-      "hasTickets": true,
+      "hasTickets": false,
       "stage": null,
       "spectacle": {
         "slug": "hrustalnaya-tufelka",
@@ -520,7 +409,7 @@
     {
       "id": 988,
       "date": "2027-01-03 18:00:00",
-      "hasTickets": true,
+      "hasTickets": false,
       "stage": null,
       "spectacle": {
         "slug": "hrustalnaya-tufelka",
@@ -987,7 +876,7 @@
     {
       "id": 976,
       "date": "2027-01-05 18:00:00",
-      "hasTickets": false,
+      "hasTickets": true,
       "stage": null,
       "spectacle": {
         "slug": "shchelkunchik",
